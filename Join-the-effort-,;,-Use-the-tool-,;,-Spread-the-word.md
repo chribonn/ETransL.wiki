@@ -1,4 +1,4 @@
-![Image](./Images/ETransL_Promo.png)
+![Join, Use, Share](https://github.com/chribonn/ETransL/blob/main/Images/ETransL_Promo.png)
 
 We would like to develop this tool further and can only do so with **YOUR** help.
 
