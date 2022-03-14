@@ -1,1 +1,1 @@
-Join the effort, Use the tool, Spread the word.
+Join the effort ,;, Use the tool ,;, Spread the word
