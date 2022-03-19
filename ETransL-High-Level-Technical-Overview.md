@@ -55,8 +55,8 @@ ETransL execution is as follows:
 * Execute the Template file for each row of the Transaction file
   + Write the output to the transformation file
 
-* Close all the opened files
+* Close the log and transformation files
 
-* Alert the user that the processing has finished.
+* Alert the user that the processing has finished
 
     
