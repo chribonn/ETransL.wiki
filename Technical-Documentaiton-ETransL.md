@@ -16,7 +16,7 @@ ___
 
 ## Top Level
 
-![Image](./TECHDOCS/FlowChart-ETransL.PNG "Top Level Flow Diagram")
+![Image](https://github.com/chribonn/ETransL/blob/main/TECHDOCS/FlowChart-ETransL.PNG "Top Level Flow Diagram")
 
 ETransL execution is as follows:
 
