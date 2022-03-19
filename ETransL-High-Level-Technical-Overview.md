@@ -1,4 +1,4 @@
-# ETransL Technical Documentaiton
+# ETransL Technical Documentation
 
 ## Revisions
 
@@ -28,7 +28,7 @@ ETransL execution is as follows:
 	 + Template Workbook Sheet
 	 + First Transaction Row
 
-  *  Parameters that will be autofilled if left blank:
+  *  Parameters that will be auto filled if left blank:
      + First Transaction Row - Assumed to be '*1*'
      + Last Transactions Row - Assumed to be '*1048576*'
      + Template Start Row - Assumed to be '*1*'
