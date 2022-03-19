@@ -29,6 +29,8 @@ This module will:
 
 ![Image](https://github.com/chribonn/ETransL/blob/main/TECHDOCS/FlowChart-ETransL-LoadTemplate%20-%20Pg1.PNG "Load Template Flow Diagram Page 1 of 2")
 
+***
+
 ![Image](https://github.com/chribonn/ETransL/blob/main/TECHDOCS/FlowChart-ETransL-LoadTemplate%20-%20Pg2.PNG "Load Template Flow Diagram Page 2 of 2")
 
 ## Solution walk through
