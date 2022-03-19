@@ -52,7 +52,11 @@ ETransL execution is as follows:
     + **Notes**: These are not referenced by ETransL
   + **Total Rec Len**: This is not referenced by ETransL. It is used to provide an indication of the output.  The value is computed by totalling the **Length** row of all those operations that have **Output** set to '*Y*'.
 
+* Execute the Template file for each row of the Transaction file
+  + Write the output to the transformation file
 
-* Execute the Template file. 
+* Close all the opened files
+
+* Alert the user that the processing has finished.
 
     
