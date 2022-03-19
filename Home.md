@@ -9,3 +9,5 @@
 ### Technical
 
 [High level technical overview](https://github.com/chribonn/ETransL/wiki/Technical-Documentaiton%5CETransL)
+
+[ETransL Load and Validate the Template Workbook](https://github.com/chribonn/ETransL/wiki/ETransL-Load-and-Validate-Template-Technical-Overview)
