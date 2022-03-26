@@ -2,12 +2,12 @@
 
 ## How can I help
 
-### [Be part of the effort to develop ETransL](https://github.com/chribonn/ETransL/wiki/Join-the-effort-,;,-Use-the-tool-,;,-Spread-the-word)
+### [Be part of the effort to develop ETransL](https://github.com/chribonn/ETransL/wiki/Promo%5CJoin-the-effort-,;,-Use-the-tool-,;,-Spread-the-word)
 
 ## Technical
 
-### [High level technical overview](https://github.com/chribonn/ETransL/wiki/Technical-Documentaiton%5CETransL)
+### [High level technical overview](https://github.com/chribonn/ETransL/wiki/Technical%5CHigh-Level-Technical-Overview)
 
-### [Load and Validate the Template Workbook](https://github.com/chribonn/ETransL/wiki/ETransL-Load-and-Validate-Template-Technical-Overview)
+### [Load and Validate the Template Workbook](https://github.com/chribonn/ETransL/wiki/Technical%5CLoad-and-Validate-the-Template-Workbook)
 
-### [Process Transactions](https://github.com/chribonn/ETransL/wiki/Process-Transactions)
+### [Process Transactions](https://github.com/chribonn/ETransL/wiki/Technical%5CProcess-Transactions)
