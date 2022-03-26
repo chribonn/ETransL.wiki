@@ -1,6 +1,4 @@
-# Welcome to the ETransL wiki!
-
-## How can I help
+## How can I help?
 
 ### [Be part of the effort to develop ETransL](https://github.com/chribonn/ETransL/wiki/Promo%5CJoin-the-effort-,;,-Use-the-tool-,;,-Spread-the-word)
 
