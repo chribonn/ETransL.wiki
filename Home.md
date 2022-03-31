@@ -12,3 +12,5 @@
 
 ### [Update MetaData](https://github.com/chribonn/ETransL/wiki/Technical%5CUpdate-MetaData)
 
+### [Apply Padding](https://github.com/chribonn/ETransL/wiki/Technical%5CApply-Padding)
+
