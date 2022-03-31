@@ -34,4 +34,4 @@ Padding is made up of *direction=L\R, default R* concatenated to *padding charac
   - Concatenate *Padding Characters* to *Input String* depending on the *Padding Direction*
 * If length of *Input String* is greater than *String Length* and *Input String* is Numeric write a WARNING to the log file
 * Crop *Input String* to *String Length*. If *Padding Direction* is L remove excess characters from the left side, otherwise crop from the right
-* Return *Input String* tot he calling module.
+* Return *Input String* to the calling module
