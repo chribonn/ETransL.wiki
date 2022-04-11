@@ -14,7 +14,7 @@
 
 ### [Apply Padding](https://github.com/chribonn/ETransL/wiki/Technical%5CApply-Padding)
 
-## Operations
+## Technical Operations
 
 ### [SK](https://github.com/chribonn/ETransL/wiki/Technical%5COperation-SK)
 
