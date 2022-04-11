@@ -18,4 +18,6 @@
 
 ### [SK](https://github.com/chribonn/ETransL/wiki/Technical%5COperation-SK)
 
+### [IC](https://github.com/chribonn/ETransL/wiki/Technical%5COperation-IC)
+
 
