@@ -18,7 +18,7 @@ ___
 
 Operation *SK* does nothing. It allows the developer to insert a column gap in the template file. ETransL will stop processing a row when it encounters a column with no title / operation. 
 
-While the Title needs to be unique, anything you type in after the SK command is ignored. This makes it possible to use this operation for documentation purposes. 
+While the Title needs to be unique, anything you type underneath the SK command is ignored. This makes it possible to use this operation for documentation purposes. 
 
 
 ## Flow Diagram
